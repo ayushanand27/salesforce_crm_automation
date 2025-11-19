@@ -1,0 +1,29 @@
+<template>
+    <div class="slds-card">
+        <div class="slds-card__header slds-grid">
+            <header class="slds-media slds-media_center">
+                <div class="slds-media__body">
+                    <h2 class="slds-card__header-title">
+                        <span>Lead Management Dashboard</span>
+                    </h2>
+                </div>
+            </header>
+        </div>
+        <div class="slds-card__body slds-card__body_inner">
+            <div class="slds-grid slds-wrap">
+                <div class="slds-size_1-of-3">
+                    <div class="slds-text-heading_large">{totalLeads}</div>
+                    <div class="slds-text-title">Total Leads</div>
+                </div>
+                <div class="slds-size_1-of-3">
+                    <div class="slds-text-heading_large">{highPriorityLeads}</div>
+                    <div class="slds-text-title">High Priority</div>
+                </div>
+                <div class="slds-size_1-of-3">
+                    <div class="slds-text-heading_large">{conversionRate}%</div>
+                    <div class="slds-text-title">Conversion Rate</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</template>
